@@ -365,6 +365,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [10 min mail](https://10minutemail.com/10MinuteMail/index.html?dswid=-4717) - Have a temporary email for 10 minutes.
 - [Asciinema](https://asciinema.org/~nikivi) - Free and open source way to record terminal sessions and share them on the web.
+- [Bracketmade](https://bracketmade.com/) - Tournament bracket maker for elimination, round robin and Swiss formats.
 - [Can I use](http://caniuse.com/) - Use Google Analytics to decide whether users can use a feature in your website.
 - [Carbon](https://carbon.now.sh/) - Create and share beautiful images of your source code.
 - [Cdecl](https://cdecl.org/) - Translate C code to English.
@@ -401,7 +402,6 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Vocaroo](http://vocaroo.com/) - Voice recording service.
 - [Wakatime](https://wakatime.com/dashboard) - Track time and amount you code in particular languages.
 - [Wolfram alpha](http://www.wolframalpha.com/) - Online calculator for higher math computation.
-- [Bracketmade](https://bracketmade.com/) - Tournament bracket maker for elimination, round robin and Swiss formats.
 
 ## Video
 
